@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestiunea Rețetelor API</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Platformă de Gestiune a Rețetelor</h1>
+        <p>Proiect Full-Stack: Flask + SQLite + HTML/CSS/JS</p>
+    </header>
+
+    <main>
+        <section id="add-recipe-section">
+            <h2>Adaugă Rețetă</h2>
+            <form id="recipe-form">
+                <div>
+                    <label for="title">Titlu:</label>
+                    <input type="text" id="title" name="title" required>
+                </div>
+                <div>
+                    <label for="ingredients">Ingrediente:</label>
+                    <textarea id="ingredients" name="ingredients" required placeholder="Ex: Făină, ouă, zahăr, lapte"></textarea>
+                </div>
+                <div>
+                    <label for="instructions">Instrucțiuni:</label>
+                    <textarea id="instructions" name="instructions" required placeholder="Ex: Se amestecă ingredientele, se coace 30 min..."></textarea>
+                </div>
+                 <div>
+                    <label for="prep_time_minutes">Timp de preparare (minute):</label>
+                    <input type="number" id="prep_time_minutes" name="prep_time_minutes" min="1" value="30">
+                </div>
+                <button type="submit">Salvează Rețeta</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="recipe-list-section">
+            <h2>Rețetele Existente</h2>
+            <div id="recipes-container">
+                <p>Se încarcă lista de rețete de la server...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Aplicație Full-Stack Demo | Python & JavaScript</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

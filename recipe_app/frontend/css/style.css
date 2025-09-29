@@ -1,0 +1,165 @@
+/* style.css */
+
+/* Reset de bază */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Fundal alb-gri deschis */
+    color: #343a40; 
+    line-height: 1.6;
+}
+
+/* Antet */
+header {
+    background-color: #007bff; /* Albastru primar */
+    color: white;
+    padding: 1.5rem 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h2 {
+    color: #007bff; 
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #ced4da;
+}
+
+/* Stil pentru Formularul de Rețete */
+#recipe-form div {
+    margin-bottom: 1rem;
+}
+
+#recipe-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #495057;
+}
+
+#recipe-form input[type="text"],
+#recipe-form input[type="number"],
+#recipe-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+    resize: vertical;
+}
+
+#recipe-form input:focus,
+#recipe-form textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+button[type="submit"] {
+    background-color: #28a745; /* Verde pentru Save */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #dee2e6;
+    margin: 3rem 0;
+}
+
+/* Stil pentru Lista de Rețete (Responsiv Grid) */
+#recipes-container {
+    display: grid;
+    /* Creează coloane flexibile, minim 320px lățime */
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.recipe-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+    border: 1px solid #e9ecef;
+    transition: transform 0.3s ease-in-out;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+.recipe-card h3 {
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.recipe-card details {
+    margin-top: 10px;
+    padding: 5px 0;
+    border-top: 1px dashed #ced4da;
+}
+
+.recipe-card summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #007bff;
+}
+
+.error {
+    color: #dc3545; /* Roșu pentru erori */
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 4rem;
+    border-top: 1px solid #e9ecef;
+    color: #6c757d;
+    font-size: 0.9em;
+}
+
+/* Stil pentru butoanele de acțiune (Edit/Delete) */
+.action-buttons {
+    margin-top: 15px;
+}
+
+.action-buttons button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.delete-btn {
+    background-color: #dc3545; /* Roșu */
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
